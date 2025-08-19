@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JogoDaVelha.MainPage">
+
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+
+            <GradientStop Color="purple" Offset="0.5"/>
+            <GradientStop Color="MediumPurple" Offset="0.5"/>
+
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="BackgroundColor" Value="Transparent"/>
+            <Setter Property="CornerRadius" Value="15"/>
+            <Setter Property="TextColor" Value="Black"/>
+            <Setter Property="FontSize" Value = "80"/>
+            <Setter Property="BorderWidth" Value="3"/>
+            <Setter Property="BorderColor" Value="white"/>
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="*, *, *, *" ColumnDefinitions="*, *, *" ColumnSpacing="15" RowSpacing="15" Margin="10">
+        <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="3" Text="jogo da velha">
+            
+        </Label>
+        <Label x:Name="pointX" Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" Text="Pontos X:">
+
+        </Label>
+        <Label x:Name="pointO" Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="3" Text="Pontos O:">
+
+        </Label>
+
+        <Button x:Name="btn10" Grid.Row="1" Grid.Column="0" Clicked="Button_Clicked"/>
+        <Button x:Name="btn11" Grid.Row="1" Grid.Column="1" Clicked="Button_Clicked"/>
+        <Button x:Name="btn12" Grid.Row="1" Grid.Column="2" Clicked="Button_Clicked"/>
+
+        <Button x:Name="btn20" Grid.Row="2" Grid.Column="0" Clicked="Button_Clicked"/>
+        <Button x:Name="btn21" Grid.Row="2" Grid.Column="1" Clicked="Button_Clicked"/>
+        <Button x:Name="btn22" Grid.Row="2" Grid.Column="2" Clicked="Button_Clicked"/>
+
+        <Button x:Name="btn30" Grid.Row="3" Grid.Column="0" Clicked="Button_Clicked"/>
+        <Button x:Name="btn31" Grid.Row="3" Grid.Column="1" Clicked="Button_Clicked"/>
+        <Button x:Name="btn32" Grid.Row="3" Grid.Column="2" Clicked="Button_Clicked"/>
+    </Grid>
+    
+</ContentPage>
